@@ -3,7 +3,7 @@
 I'm a Computer Engineering student at SDSU. I'm into robotics, control systems & embedded systems.
 
 ### Research
-- Working with the Unitree Go1 quadruped robot at SDSU's Dynamic Systems and Control Lab
+- Working with the Unitree Go1 quadruped robot at SDSU's Dynamic Systems and Control Lab: [RL-tuned PD gains](https://github.com/likaelektrika05/go1-rl-pd-tuning), using reinforcement learning to tune a robot's controller, first on a 2-link arm, then on one Go1 leg
 - NSF REU at OSU: automated the American Pinbed, a sheet-metal forming machine, and built a [Python tool](https://github.com/likaelektrika05/american-pinbed-cad-tools) that turns 3D CAD models into pin-height data
 - Senior design: "NO-sense" a buried sensor that measures nitric oxide near tomato roots
 

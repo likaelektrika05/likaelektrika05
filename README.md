@@ -30,6 +30,6 @@ Here's some stuff I've built:
 ### Other projects
 - [Korra](https://github.com/likaelektrika05/korra-ai), an AI agent I built step by step: tools, memory, human approval, prompt testing
 - Wordle game, not that impressive, I just LOVE wordle.
-- GradVision, full-stack web app, Team project
+- GradVision, full-stack grad school planning web app, team project: [frontend](https://github.com/GradVision-Team/GradVision-frontend) (Next.js) and [backend](https://github.com/GradVision-Team/GradVision-backend) (FastAPI)
 - Maze Runner Trivia, BigInteger, Bank Account in C#
 - Coin toss and system reliability simulations in MATLAB
